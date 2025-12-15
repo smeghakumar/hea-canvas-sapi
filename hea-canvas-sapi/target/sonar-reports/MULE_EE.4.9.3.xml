@@ -1,0 +1,48 @@
+<testExecutions version="1">
+  <file path="src/test/munit/canvas-test-suite.xml">
+    <testCase name="canvas-test-suite-request-canvas-sub-flow" duration="389"/>
+    <testCase name="canvas-test-suite-connectivity" duration="6314"/>
+    <testCase name="canvas-test-suite-bad-request" duration="259"/>
+  </file>
+  <file path="src/test/munit/health-suite.xml">
+    <testCase name="health-check-sub-flow-test" duration="235"/>
+  </file>
+  <file path="src/test/munit/assignment-test-suite.xml">
+    <testCase name="get-assignments-by-courseid-sub-flow-test" duration="441"/>
+    <testCase name="get-assignments-exception-test" duration="210"/>
+  </file>
+  <file path="src/test/munit/enrol-test-suite.xml">
+    <testCase name="retrieve-course-enrollment-sub-flow-test" duration="459"/>
+    <testCase name="get-enrol-exception-test" duration="188"/>
+    <testCase name="create-course-enrollment-sub-flow-test" duration="559"/>
+  </file>
+  <file path="src/test/munit/grade-test-suite.xml">
+    <testCase name="get-course-grades-by-courseid-sub-flow-test" duration="94"/>
+  </file>
+  <file path="src/test/munit/api-test-suite.xml">
+    <testCase name="api-test-suite-not-implemented" duration="410"/>
+    <testCase name="api-test-suite-unsupported-media-type" duration="432"/>
+    <testCase name="get-course-courseid-assignment" duration="20"/>
+    <testCase name="api-test-suite-hea-canvas-sapi-bad-request" duration="394"/>
+    <testCase name="api-test-suite-not-acceptable" duration="567"/>
+    <testCase name="api-test-suite-not-found" duration="640"/>
+    <testCase name="get-course-courseid-enrollment" duration="14"/>
+    <testCase name="get-course" duration="20"/>
+    <testCase name="api-test-suite-method-not-allowed" duration="406"/>
+    <testCase name="post-course" duration="7"/>
+  </file>
+  <file path="src/test/munit/user-suite.xml">
+    <testCase name="get-user-by-userid-sub-flow-test" duration="931"/>
+    <testCase name="get-user-by-criteria-sub-flow-test-error" duration="376"/>
+    <testCase name="create-user-sub-flow-test" duration="481"/>
+    <testCase name="get-user-by-userid-sub-flow-test-error" duration="537"/>
+    <testCase name="get-user-by-criteria-sub-flow-test" duration="825"/>
+    <testCase name="create-user-sub-flow-test-error" duration="190"/>
+  </file>
+  <file path="src/test/munit/course-test-suite.xml">
+    <testCase name="course-exception-test" duration="334"/>
+    <testCase name="retrieve-course-by-field-sub-flow-test" duration="659"/>
+    <testCase name="create-course-sub-flow-test" duration="808"/>
+    <testCase name="create-course-exception-test" duration="316"/>
+  </file>
+</testExecutions>

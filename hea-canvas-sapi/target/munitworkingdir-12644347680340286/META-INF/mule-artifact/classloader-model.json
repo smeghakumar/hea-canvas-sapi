@@ -1,0 +1,219 @@
+{
+  "version": "1.2.0",
+  "artifactCoordinates": {
+    "groupId": "com.njclabs.hea",
+    "artifactId": "hea-canvas-sapi",
+    "version": "1.0.0-SNAPSHOT",
+    "type": "jar",
+    "classifier": "mule-application"
+  },
+  "dependencies": [
+    {
+      "artifactCoordinates": {
+        "groupId": "org.mule.connectors",
+        "artifactId": "mule-http-connector",
+        "version": "1.11.0",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/org/mule/connectors/mule-http-connector/1.11.0/mule-http-connector-1.11.0-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "org.mule.connectors",
+        "artifactId": "mule-sockets-connector",
+        "version": "1.2.7",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/org/mule/connectors/mule-sockets-connector/1.2.7/mule-sockets-connector-1.2.7-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "org.mule.modules",
+        "artifactId": "mule-apikit-module",
+        "version": "1.11.10",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/org/mule/modules/mule-apikit-module/1.11.10/mule-apikit-module-1.11.10-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "com.mulesoft.modules",
+        "artifactId": "mule-secure-configuration-property-module",
+        "version": "1.2.7",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/com/mulesoft/modules/mule-secure-configuration-property-module/1.2.7/mule-secure-configuration-property-module-1.2.7-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "com.mulesoft.munit",
+        "artifactId": "munit-runner",
+        "version": "3.6.2",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/com/mulesoft/munit/munit-runner/3.6.2/munit-runner-3.6.2-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "com.mulesoft.munit",
+        "artifactId": "munit-tools",
+        "version": "3.6.2",
+        "type": "jar",
+        "classifier": "mule-plugin"
+      },
+      "uri": "file:/root/.m2/repository/com/mulesoft/munit/munit-tools/3.6.2/munit-tools-3.6.2-mule-plugin.jar"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "org.mule.weave",
+        "artifactId": "assertions",
+        "version": "1.0.2",
+        "type": "jar"
+      },
+      "uri": "file:/root/.m2/repository/org/mule/weave/assertions/1.0.2/assertions-1.0.2.jar",
+      "resources": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/maven/org.mule.weave/assertions/pom-default.xml",
+        "META-INF/maven/org.mule.weave/assertions/pom.properties",
+        "dw/test/Asserts.dwl",
+        "dw/test/internal/Utils.dwl"
+      ]
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "org.mule.weave",
+        "artifactId": "wlang",
+        "version": "2.2.2",
+        "type": "jar"
+      },
+      "uri": "file:/root/.m2/repository/org/mule/weave/wlang/2.2.2/wlang-2.2.2.jar",
+      "resources": [
+        "META-INF/MANIFEST.MF",
+        "META-INF/maven/org.mule.weave/wlang/pom-default.xml",
+        "META-INF/maven/org.mule.weave/wlang/pom.properties",
+        "META-INF/native-image/resource-config.json",
+        "dw/Core.dwl",
+        "dw/Crypto.dwl",
+        "dw/Runtime.dwl",
+        "dw/System.dwl",
+        "dw/core/Arrays.dwl",
+        "dw/core/Binaries.dwl",
+        "dw/core/Numbers.dwl",
+        "dw/core/Objects.dwl",
+        "dw/core/Strings.dwl",
+        "dw/core/URL.dwl",
+        "dw/extension/DataFormat.dwl",
+        "dw/module/Multipart.dwl",
+        "dw/util/Diff.dwl",
+        "dw/util/Timer.dwl",
+        "dw/util/Tree.dwl",
+        "dw/util/Values.dwl"
+      ]
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.7",
+        "type": "jar"
+      },
+      "uri": "file:/root/.m2/repository/org/scala-lang/scala-library/2.12.7/scala-library-2.12.7.jar",
+      "packages": [
+        "scala",
+        "scala.annotation",
+        "scala.annotation.meta",
+        "scala.annotation.unchecked",
+        "scala.beans",
+        "scala.collection",
+        "scala.collection.concurrent",
+        "scala.collection.convert",
+        "scala.collection.generic",
+        "scala.collection.immutable",
+        "scala.collection.mutable",
+        "scala.collection.parallel",
+        "scala.collection.parallel.immutable",
+        "scala.collection.parallel.mutable",
+        "scala.collection.script",
+        "scala.compat",
+        "scala.concurrent",
+        "scala.concurrent.duration",
+        "scala.concurrent.forkjoin",
+        "scala.concurrent.impl",
+        "scala.io",
+        "scala.math",
+        "scala.ref",
+        "scala.reflect",
+        "scala.reflect.macros.internal",
+        "scala.runtime",
+        "scala.runtime.java8",
+        "scala.sys",
+        "scala.sys.process",
+        "scala.text",
+        "scala.util",
+        "scala.util.control",
+        "scala.util.hashing",
+        "scala.util.matching"
+      ],
+      "resources": [
+        "META-INF/MANIFEST.MF",
+        "library.properties",
+        "rootdoc.txt"
+      ]
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "9a250305-af4c-41d4-9969-55b5128b5b10",
+        "artifactId": "hea-canvas-sapi",
+        "version": "1.0.5",
+        "type": "zip",
+        "classifier": "raml"
+      },
+      "uri": "file:/root/.m2/repository/9a250305-af4c-41d4-9969-55b5128b5b10/hea-canvas-sapi/1.0.5/hea-canvas-sapi-1.0.5-raml.zip"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "b0beec90-c6cc-4c36-8f7c-ef1f8f91253b",
+        "artifactId": "istika-error-responses",
+        "version": "1.0.5",
+        "type": "zip",
+        "classifier": "raml-fragment"
+      },
+      "uri": "file:/root/.m2/repository/b0beec90-c6cc-4c36-8f7c-ef1f8f91253b/istika-error-responses/1.0.5/istika-error-responses-1.0.5-raml-fragment.zip"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "b0beec90-c6cc-4c36-8f7c-ef1f8f91253b",
+        "artifactId": "istika-common-header-library",
+        "version": "1.0.4",
+        "type": "zip",
+        "classifier": "raml-fragment"
+      },
+      "uri": "file:/root/.m2/repository/b0beec90-c6cc-4c36-8f7c-ef1f8f91253b/istika-common-header-library/1.0.4/istika-common-header-library-1.0.4-raml-fragment.zip"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "68ef9520-24e9-4cf2-b2f5-620025690913",
+        "artifactId": "anypoint-best-practices",
+        "version": "1.6.1",
+        "type": "zip",
+        "classifier": "light-ruleset"
+      },
+      "uri": "file:/root/.m2/repository/68ef9520-24e9-4cf2-b2f5-620025690913/anypoint-best-practices/1.6.1/anypoint-best-practices-1.6.1-light-ruleset.zip"
+    },
+    {
+      "artifactCoordinates": {
+        "groupId": "9a250305-af4c-41d4-9969-55b5128b5b10",
+        "artifactId": "njc-hea-datatype-library",
+        "version": "1.0.65",
+        "type": "zip",
+        "classifier": "raml-fragment"
+      },
+      "uri": "file:/root/.m2/repository/9a250305-af4c-41d4-9969-55b5128b5b10/njc-hea-datatype-library/1.0.65/njc-hea-datatype-library-1.0.65-raml-fragment.zip"
+    }
+  ]
+}

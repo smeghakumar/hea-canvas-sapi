@@ -1,0 +1,957 @@
+{
+  "coverage": 92.5,
+  "requiredApplicationCoverage": -1.0,
+  "requiredResourceCoverage": -1.0,
+  "requiredFlowCoverage": -1.0,
+  "flowCount": 25,
+  "processorCount": 160,
+  "coveredProcessorCount": 148,
+  "files": [
+    {
+      "name": "course.xml",
+      "flowCount": 2,
+      "coverage": 100.0,
+      "processorCount": 22,
+      "weight": 13.75,
+      "flows": [
+        {
+          "name": "create-course-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 11,
+          "lines": [
+            {
+              "lineNumber": 62,
+              "covered": true
+            },
+            {
+              "lineNumber": 42,
+              "covered": true
+            },
+            {
+              "lineNumber": 84,
+              "covered": true
+            },
+            {
+              "lineNumber": 36,
+              "covered": true
+            },
+            {
+              "lineNumber": 13,
+              "covered": true
+            },
+            {
+              "lineNumber": 46,
+              "covered": true
+            },
+            {
+              "lineNumber": 52,
+              "covered": true
+            },
+            {
+              "lineNumber": 69,
+              "covered": true
+            },
+            {
+              "lineNumber": 75,
+              "covered": true
+            },
+            {
+              "lineNumber": 19,
+              "covered": true
+            },
+            {
+              "lineNumber": 30,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "retrieve-course-by-field-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 11,
+          "lines": [
+            {
+              "lineNumber": 167,
+              "covered": true
+            },
+            {
+              "lineNumber": 124,
+              "covered": true
+            },
+            {
+              "lineNumber": 112,
+              "covered": true
+            },
+            {
+              "lineNumber": 157,
+              "covered": true
+            },
+            {
+              "lineNumber": 144,
+              "covered": true
+            },
+            {
+              "lineNumber": 128,
+              "covered": true
+            },
+            {
+              "lineNumber": 100,
+              "covered": true
+            },
+            {
+              "lineNumber": 94,
+              "covered": true
+            },
+            {
+              "lineNumber": 151,
+              "covered": true
+            },
+            {
+              "lineNumber": 118,
+              "covered": true
+            },
+            {
+              "lineNumber": 134,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "error.xml",
+      "flowCount": 2,
+      "coverage": 100.0,
+      "processorCount": 24,
+      "weight": 15.0,
+      "flows": [
+        {
+          "name": "error-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 3,
+          "coveredProcessorCount": 3,
+          "lines": [
+            {
+              "lineNumber": 179,
+              "covered": true
+            },
+            {
+              "lineNumber": 185,
+              "covered": true
+            },
+            {
+              "lineNumber": 201,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "global-error-handler",
+          "type": "ERROR_HANDLER",
+          "coverage": 100.0,
+          "messageProcessorCount": 21,
+          "coveredProcessorCount": 21,
+          "lines": [
+            {
+              "lineNumber": 43,
+              "covered": true
+            },
+            {
+              "lineNumber": 164,
+              "covered": true
+            },
+            {
+              "lineNumber": 66,
+              "covered": true
+            },
+            {
+              "lineNumber": 32,
+              "covered": true
+            },
+            {
+              "lineNumber": 141,
+              "covered": true
+            },
+            {
+              "lineNumber": 89,
+              "covered": true
+            },
+            {
+              "lineNumber": 54,
+              "covered": true
+            },
+            {
+              "lineNumber": 49,
+              "covered": true
+            },
+            {
+              "lineNumber": 21,
+              "covered": true
+            },
+            {
+              "lineNumber": 118,
+              "covered": true
+            },
+            {
+              "lineNumber": 146,
+              "covered": true
+            },
+            {
+              "lineNumber": 169,
+              "covered": true
+            },
+            {
+              "lineNumber": 27,
+              "covered": true
+            },
+            {
+              "lineNumber": 72,
+              "covered": true
+            },
+            {
+              "lineNumber": 123,
+              "covered": true
+            },
+            {
+              "lineNumber": 100,
+              "covered": true
+            },
+            {
+              "lineNumber": 95,
+              "covered": true
+            },
+            {
+              "lineNumber": 112,
+              "covered": true
+            },
+            {
+              "lineNumber": 77,
+              "covered": true
+            },
+            {
+              "lineNumber": 135,
+              "covered": true
+            },
+            {
+              "lineNumber": 158,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "grade.xml",
+      "flowCount": 1,
+      "coverage": 90.9090909090909,
+      "processorCount": 11,
+      "weight": 6.875,
+      "flows": [
+        {
+          "name": "get-course-grades-by-courseid-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 90.9090909090909,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 10,
+          "lines": [
+            {
+              "lineNumber": 19,
+              "covered": true
+            },
+            {
+              "lineNumber": 34,
+              "covered": true
+            },
+            {
+              "lineNumber": 27,
+              "covered": true
+            },
+            {
+              "lineNumber": 18,
+              "covered": true
+            },
+            {
+              "lineNumber": 16,
+              "covered": true
+            },
+            {
+              "lineNumber": 8,
+              "covered": true
+            },
+            {
+              "lineNumber": 17,
+              "covered": true
+            },
+            {
+              "lineNumber": 23,
+              "covered": false
+            },
+            {
+              "lineNumber": 20,
+              "covered": true
+            },
+            {
+              "lineNumber": 26,
+              "covered": true
+            },
+            {
+              "lineNumber": 9,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enrol.xml",
+      "flowCount": 2,
+      "coverage": 95.45454545454545,
+      "processorCount": 22,
+      "weight": 13.75,
+      "flows": [
+        {
+          "name": "retrieve-course-enrollment-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 11,
+          "lines": [
+            {
+              "lineNumber": 17,
+              "covered": true
+            },
+            {
+              "lineNumber": 26,
+              "covered": true
+            },
+            {
+              "lineNumber": 34,
+              "covered": true
+            },
+            {
+              "lineNumber": 18,
+              "covered": true
+            },
+            {
+              "lineNumber": 9,
+              "covered": true
+            },
+            {
+              "lineNumber": 8,
+              "covered": true
+            },
+            {
+              "lineNumber": 20,
+              "covered": true
+            },
+            {
+              "lineNumber": 23,
+              "covered": true
+            },
+            {
+              "lineNumber": 19,
+              "covered": true
+            },
+            {
+              "lineNumber": 16,
+              "covered": true
+            },
+            {
+              "lineNumber": 27,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "create-course-enrollment-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 90.9090909090909,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 10,
+          "lines": [
+            {
+              "lineNumber": 50,
+              "covered": true
+            },
+            {
+              "lineNumber": 57,
+              "covered": true
+            },
+            {
+              "lineNumber": 65,
+              "covered": true
+            },
+            {
+              "lineNumber": 38,
+              "covered": true
+            },
+            {
+              "lineNumber": 51,
+              "covered": true
+            },
+            {
+              "lineNumber": 49,
+              "covered": true
+            },
+            {
+              "lineNumber": 58,
+              "covered": true
+            },
+            {
+              "lineNumber": 37,
+              "covered": true
+            },
+            {
+              "lineNumber": 54,
+              "covered": false
+            },
+            {
+              "lineNumber": 48,
+              "covered": true
+            },
+            {
+              "lineNumber": 47,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "canvas.xml",
+      "flowCount": 1,
+      "coverage": 81.25,
+      "processorCount": 16,
+      "weight": 10.0,
+      "flows": [
+        {
+          "name": "request-canvas-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 81.25,
+          "messageProcessorCount": 16,
+          "coveredProcessorCount": 13,
+          "lines": [
+            {
+              "lineNumber": 82,
+              "covered": true
+            },
+            {
+              "lineNumber": 42,
+              "covered": true
+            },
+            {
+              "lineNumber": 97,
+              "covered": true
+            },
+            {
+              "lineNumber": 136,
+              "covered": true
+            },
+            {
+              "lineNumber": 102,
+              "covered": true
+            },
+            {
+              "lineNumber": 117,
+              "covered": true
+            },
+            {
+              "lineNumber": 14,
+              "covered": true
+            },
+            {
+              "lineNumber": 144,
+              "covered": true
+            },
+            {
+              "lineNumber": 131,
+              "covered": true
+            },
+            {
+              "lineNumber": 54,
+              "covered": true
+            },
+            {
+              "lineNumber": 76,
+              "covered": false
+            },
+            {
+              "lineNumber": 37,
+              "covered": true
+            },
+            {
+              "lineNumber": 112,
+              "covered": true
+            },
+            {
+              "lineNumber": 71,
+              "covered": false
+            },
+            {
+              "lineNumber": 31,
+              "covered": true
+            },
+            {
+              "lineNumber": 65,
+              "covered": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "user.xml",
+      "flowCount": 3,
+      "coverage": 97.05882352941177,
+      "processorCount": 34,
+      "weight": 21.25,
+      "flows": [
+        {
+          "name": "get-user-by-userid-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 11,
+          "lines": [
+            {
+              "lineNumber": 239,
+              "covered": true
+            },
+            {
+              "lineNumber": 253,
+              "covered": true
+            },
+            {
+              "lineNumber": 229,
+              "covered": true
+            },
+            {
+              "lineNumber": 247,
+              "covered": true
+            },
+            {
+              "lineNumber": 207,
+              "covered": true
+            },
+            {
+              "lineNumber": 191,
+              "covered": true
+            },
+            {
+              "lineNumber": 223,
+              "covered": true
+            },
+            {
+              "lineNumber": 197,
+              "covered": true
+            },
+            {
+              "lineNumber": 262,
+              "covered": true
+            },
+            {
+              "lineNumber": 219,
+              "covered": true
+            },
+            {
+              "lineNumber": 213,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "get-user-by-criteria-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 92.3076923076923,
+          "messageProcessorCount": 13,
+          "coveredProcessorCount": 12,
+          "lines": [
+            {
+              "lineNumber": 105,
+              "covered": false
+            },
+            {
+              "lineNumber": 169,
+              "covered": true
+            },
+            {
+              "lineNumber": 145,
+              "covered": true
+            },
+            {
+              "lineNumber": 94,
+              "covered": true
+            },
+            {
+              "lineNumber": 129,
+              "covered": true
+            },
+            {
+              "lineNumber": 88,
+              "covered": true
+            },
+            {
+              "lineNumber": 155,
+              "covered": true
+            },
+            {
+              "lineNumber": 139,
+              "covered": true
+            },
+            {
+              "lineNumber": 135,
+              "covered": true
+            },
+            {
+              "lineNumber": 180,
+              "covered": true
+            },
+            {
+              "lineNumber": 123,
+              "covered": true
+            },
+            {
+              "lineNumber": 163,
+              "covered": true
+            },
+            {
+              "lineNumber": 113,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "create-user-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 10,
+          "coveredProcessorCount": 10,
+          "lines": [
+            {
+              "lineNumber": 69,
+              "covered": true
+            },
+            {
+              "lineNumber": 36,
+              "covered": true
+            },
+            {
+              "lineNumber": 46,
+              "covered": true
+            },
+            {
+              "lineNumber": 30,
+              "covered": true
+            },
+            {
+              "lineNumber": 19,
+              "covered": true
+            },
+            {
+              "lineNumber": 52,
+              "covered": true
+            },
+            {
+              "lineNumber": 42,
+              "covered": true
+            },
+            {
+              "lineNumber": 78,
+              "covered": true
+            },
+            {
+              "lineNumber": 13,
+              "covered": true
+            },
+            {
+              "lineNumber": 62,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "api.xml",
+      "flowCount": 12,
+      "coverage": 64.70588235294117,
+      "processorCount": 17,
+      "weight": 10.625,
+      "flows": [
+        {
+          "name": "post:\\enrol:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 0.0,
+          "messageProcessorCount": 2,
+          "coveredProcessorCount": 0,
+          "lines": [
+            {
+              "lineNumber": 114,
+              "covered": false
+            },
+            {
+              "lineNumber": 120,
+              "covered": false
+            }
+          ]
+        },
+        {
+          "name": "get:\\course:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 1,
+          "lines": [
+            {
+              "lineNumber": 80,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "get:\\course\\(courseid)\\gradebook:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 0.0,
+          "messageProcessorCount": 2,
+          "coveredProcessorCount": 0,
+          "lines": [
+            {
+              "lineNumber": 131,
+              "covered": false
+            },
+            {
+              "lineNumber": 126,
+              "covered": false
+            }
+          ]
+        },
+        {
+          "name": "get:\\user\\(userid):heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 2,
+          "coveredProcessorCount": 2,
+          "lines": [
+            {
+              "lineNumber": 66,
+              "covered": true
+            },
+            {
+              "lineNumber": 61,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "post:\\course:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 1,
+          "lines": [
+            {
+              "lineNumber": 86,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "put:\\user:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 0.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 0,
+          "lines": [
+            {
+              "lineNumber": 26,
+              "covered": false
+            }
+          ]
+        },
+        {
+          "name": "hea-canvas-sapi-main",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 1,
+          "lines": [
+            {
+              "lineNumber": 22,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "post:\\user:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 1,
+          "lines": [
+            {
+              "lineNumber": 74,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 2,
+          "coveredProcessorCount": 2,
+          "lines": [
+            {
+              "lineNumber": 103,
+              "covered": true
+            },
+            {
+              "lineNumber": 108,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "get:\\health:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 1,
+          "lines": [
+            {
+              "lineNumber": 45,
+              "covered": true
+            }
+          ]
+        },
+        {
+          "name": "get:\\user:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 0.0,
+          "messageProcessorCount": 1,
+          "coveredProcessorCount": 0,
+          "lines": [
+            {
+              "lineNumber": 53,
+              "covered": false
+            }
+          ]
+        },
+        {
+          "name": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 2,
+          "coveredProcessorCount": 2,
+          "lines": [
+            {
+              "lineNumber": 92,
+              "covered": true
+            },
+            {
+              "lineNumber": 97,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "health.xml",
+      "flowCount": 1,
+      "coverage": 100.0,
+      "processorCount": 3,
+      "weight": 1.875,
+      "flows": [
+        {
+          "name": "health-check-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 3,
+          "coveredProcessorCount": 3,
+          "lines": [
+            {
+              "lineNumber": 33,
+              "covered": true
+            },
+            {
+              "lineNumber": 20,
+              "covered": true
+            },
+            {
+              "lineNumber": 14,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "assignment.xml",
+      "flowCount": 1,
+      "coverage": 100.0,
+      "processorCount": 11,
+      "weight": 6.875,
+      "flows": [
+        {
+          "name": "get-assignments-by-courseid-sub-flow",
+          "type": "SUB_FLOW",
+          "coverage": 100.0,
+          "messageProcessorCount": 11,
+          "coveredProcessorCount": 11,
+          "lines": [
+            {
+              "lineNumber": 20,
+              "covered": true
+            },
+            {
+              "lineNumber": 37,
+              "covered": true
+            },
+            {
+              "lineNumber": 21,
+              "covered": true
+            },
+            {
+              "lineNumber": 26,
+              "covered": true
+            },
+            {
+              "lineNumber": 10,
+              "covered": true
+            },
+            {
+              "lineNumber": 23,
+              "covered": true
+            },
+            {
+              "lineNumber": 11,
+              "covered": true
+            },
+            {
+              "lineNumber": 29,
+              "covered": true
+            },
+            {
+              "lineNumber": 22,
+              "covered": true
+            },
+            {
+              "lineNumber": 19,
+              "covered": true
+            },
+            {
+              "lineNumber": 30,
+              "covered": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

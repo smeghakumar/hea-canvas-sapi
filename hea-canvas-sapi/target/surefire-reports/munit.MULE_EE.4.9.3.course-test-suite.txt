@@ -1,0 +1,8 @@
+SUCCESS - Test course-exception-test finished Successfully.
+SUCCESS - Test retrieve-course-by-field-sub-flow-test finished Successfully.
+SUCCESS - Test create-course-sub-flow-test finished Successfully.
+SUCCESS - Test create-course-exception-test finished Successfully.
+
+=============================================================================
+Tests run: 4 - Failures: 0 - Errors: 0 - Skipped: 0 - Time elapsed: 2.141 sec
+=============================================================================

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="MULE_EE.4.9.3.api-test-suite" time="2.925" failures="0" errors="0" skipped="0" tests="10">
+  <properties>
+    <property key="java.specification.version" value="17"/>
+    <property key="sun.jnu.encoding" value="UTF-8"/>
+    <property key="java.class.path" value="/opt/maven/boot/plexus-classworlds-2.7.0.jar"/>
+    <property key="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property key="sun.arch.data.model" value="64"/>
+    <property key="mule.resolve.mule.implementations.loader.dynamically" value="true"/>
+    <property key="java.vendor.url" value="https://adoptium.net/"/>
+    <property key="user.timezone" value="Etc/UTC"/>
+    <property key="maven.conf" value="/opt/maven/conf"/>
+    <property key="java.vm.specification.version" value="17"/>
+    <property key="os.name" value="Linux"/>
+    <property key="sun.java.launcher" value="SUN_STANDARD"/>
+    <property key="sun.boot.library.path" value="/opt/jdk-17.0.12+7/lib"/>
+    <property key="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -Dmunit.coverage.enabled=true -Dmunit.coverage.formats=html,json,console -Dmunit.coverage.runCoverage=true"/>
+    <property key="jdk.debug" value="release"/>
+    <property key="maven.home" value="/opt/maven"/>
+    <property key="sun.cpu.endian" value="little"/>
+    <property key="user.home" value="/root"/>
+    <property key="user.language" value="en"/>
+    <property key="java.specification.vendor" value="Oracle Corporation"/>
+    <property key="munit.coverage.enabled" value="true"/>
+    <property key="java.version.date" value="2024-07-16"/>
+    <property key="java.home" value="/opt/jdk-17.0.12+7"/>
+    <property key="file.separator" value="/"/>
+    <property key="java.vm.compressedOopsMode" value="32-bit"/>
+    <property key="line.separator" value="&#xa;"/>
+    <property key="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property key="java.specification.name" value="Java Platform API Specification"/>
+    <property key="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property key="java.runtime.version" value="17.0.12+7"/>
+    <property key="user.name" value="root"/>
+    <property key="mule.server.action.repetition.allowed" value="true"/>
+    <property key="path.separator" value=":"/>
+    <property key="os.version" value="6.11.0-9-generic"/>
+    <property key="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property key="file.encoding" value="UTF-8"/>
+    <property key="guice.disable.misplaced.annotation.check" value="true"/>
+    <property key="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property key="java.vendor.version" value="Temurin-17.0.12+7"/>
+    <property key="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property key="java.io.tmpdir" value="/tmp"/>
+    <property key="java.version" value="17.0.12"/>
+    <property key="user.dir" value="/root/intelog-be/upgraded-projects/archive/hea-canvas-sapi_work"/>
+    <property key="os.arch" value="amd64"/>
+    <property key="maven.multiModuleProjectDirectory" value="/root/intelog-be/upgraded-projects/archive/hea-canvas-sapi_work"/>
+    <property key="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property key="native.encoding" value="UTF-8"/>
+    <property key="munit.coverage.formats" value="html,json,console"/>
+    <property key="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property key="java.vm.info" value="mixed mode, sharing"/>
+    <property key="java.vendor" value="Eclipse Adoptium"/>
+    <property key="java.vm.version" value="17.0.12+7"/>
+    <property key="classworlds.conf" value="/opt/maven/bin/m2.conf"/>
+    <property key="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property key="library.jansi.path" value="/opt/maven/lib/jansi-native"/>
+    <property key="munit.coverage.runCoverage" value="true"/>
+    <property key="java.class.version" value="61.0"/>
+    <property key="mule.classloader.container.jpmsModuleLayer" value="false"/>
+    <property key="munit.system.properties.file" value="/root/intelog-be/upgraded-projects/archive/hea-canvas-sapi_work/target/user.system.properties"/>
+    <property key="org.glassfish.grizzly.DEFAULT_MEMORY_MANAGER" value="org.glassfish.grizzly.memory.HeapMemoryManager"/>
+  </properties>
+  <testcase time="0.41" name="api-test-suite-not-implemented" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.432" name="api-test-suite-unsupported-media-type" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.02" name="get-course-courseid-assignment" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.394" name="api-test-suite-hea-canvas-sapi-bad-request" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.567" name="api-test-suite-not-acceptable" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.64" name="api-test-suite-not-found" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.014" name="get-course-courseid-enrollment" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.02" name="get-course" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.406" name="api-test-suite-method-not-allowed" classname="MULE_EE.4.9.3.api-test-suite"/>
+  <testcase time="0.007" name="post-course" classname="MULE_EE.4.9.3.api-test-suite"/>
+</testsuite>

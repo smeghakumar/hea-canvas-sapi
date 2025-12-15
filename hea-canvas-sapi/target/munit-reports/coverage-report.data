@@ -1,0 +1,1486 @@
+{
+  "resources": [
+    {
+      "name": "course.xml",
+      "weight": 13.75,
+      "flows": [
+        {
+          "name": "create-course-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "create-course-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 62
+            },
+            {
+              "path": "create-course-sub-flow/processors/4",
+              "lineNumber": 42
+            },
+            {
+              "path": "create-course-sub-flow/processors/8",
+              "lineNumber": 84
+            },
+            {
+              "path": "create-course-sub-flow/processors/3",
+              "lineNumber": 36
+            },
+            {
+              "path": "create-course-sub-flow/processors/0",
+              "lineNumber": 13
+            },
+            {
+              "path": "create-course-sub-flow/processors/5",
+              "lineNumber": 46
+            },
+            {
+              "path": "create-course-sub-flow/processors/6",
+              "lineNumber": 52
+            },
+            {
+              "path": "create-course-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 69
+            },
+            {
+              "path": "create-course-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 75
+            },
+            {
+              "path": "create-course-sub-flow/processors/1",
+              "lineNumber": 19
+            },
+            {
+              "path": "create-course-sub-flow/processors/2",
+              "lineNumber": 30
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "create-course-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 62
+            },
+            {
+              "path": "create-course-sub-flow/processors/4",
+              "lineNumber": 42
+            },
+            {
+              "path": "create-course-sub-flow/processors/8",
+              "lineNumber": 84
+            },
+            {
+              "path": "create-course-sub-flow/processors/3",
+              "lineNumber": 36
+            },
+            {
+              "path": "create-course-sub-flow/processors/0",
+              "lineNumber": 13
+            },
+            {
+              "path": "create-course-sub-flow/processors/5",
+              "lineNumber": 46
+            },
+            {
+              "path": "create-course-sub-flow/processors/6",
+              "lineNumber": 52
+            },
+            {
+              "path": "create-course-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 69
+            },
+            {
+              "path": "create-course-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 75
+            },
+            {
+              "path": "create-course-sub-flow/processors/1",
+              "lineNumber": 19
+            },
+            {
+              "path": "create-course-sub-flow/processors/2",
+              "lineNumber": 30
+            }
+          ]
+        },
+        {
+          "name": "retrieve-course-by-field-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/8",
+              "lineNumber": 167
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/4",
+              "lineNumber": 124
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/2",
+              "lineNumber": 112
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 157
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 144
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/5",
+              "lineNumber": 128
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/1",
+              "lineNumber": 100
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/0",
+              "lineNumber": 94
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 151
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/3",
+              "lineNumber": 118
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/6",
+              "lineNumber": 134
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/8",
+              "lineNumber": 167
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/4",
+              "lineNumber": 124
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/2",
+              "lineNumber": 112
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 157
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 144
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/5",
+              "lineNumber": 128
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/1",
+              "lineNumber": 100
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/0",
+              "lineNumber": 94
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 151
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/3",
+              "lineNumber": 118
+            },
+            {
+              "path": "retrieve-course-by-field-sub-flow/processors/6",
+              "lineNumber": 134
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "error.xml",
+      "weight": 15.0,
+      "flows": [
+        {
+          "name": "error-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "error-sub-flow/processors/0",
+              "lineNumber": 179
+            },
+            {
+              "path": "error-sub-flow/processors/1",
+              "lineNumber": 185
+            },
+            {
+              "path": "error-sub-flow/processors/2",
+              "lineNumber": 201
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "error-sub-flow/processors/0",
+              "lineNumber": 179
+            },
+            {
+              "path": "error-sub-flow/processors/1",
+              "lineNumber": 185
+            },
+            {
+              "path": "error-sub-flow/processors/2",
+              "lineNumber": 201
+            }
+          ]
+        },
+        {
+          "name": "global-error-handler",
+          "type": "ERROR_HANDLER",
+          "locations": [
+            {
+              "path": "global-error-handler/1/processors/0",
+              "lineNumber": 43
+            },
+            {
+              "path": "global-error-handler/6/processors/1",
+              "lineNumber": 164
+            },
+            {
+              "path": "global-error-handler/2/processors/0",
+              "lineNumber": 66
+            },
+            {
+              "path": "global-error-handler/0/processors/2",
+              "lineNumber": 32
+            },
+            {
+              "path": "global-error-handler/5/processors/1",
+              "lineNumber": 141
+            },
+            {
+              "path": "global-error-handler/3/processors/0",
+              "lineNumber": 89
+            },
+            {
+              "path": "global-error-handler/1/processors/2",
+              "lineNumber": 54
+            },
+            {
+              "path": "global-error-handler/1/processors/1",
+              "lineNumber": 49
+            },
+            {
+              "path": "global-error-handler/0/processors/0",
+              "lineNumber": 21
+            },
+            {
+              "path": "global-error-handler/4/processors/1",
+              "lineNumber": 118
+            },
+            {
+              "path": "global-error-handler/5/processors/2",
+              "lineNumber": 146
+            },
+            {
+              "path": "global-error-handler/6/processors/2",
+              "lineNumber": 169
+            },
+            {
+              "path": "global-error-handler/0/processors/1",
+              "lineNumber": 27
+            },
+            {
+              "path": "global-error-handler/2/processors/1",
+              "lineNumber": 72
+            },
+            {
+              "path": "global-error-handler/4/processors/2",
+              "lineNumber": 123
+            },
+            {
+              "path": "global-error-handler/3/processors/2",
+              "lineNumber": 100
+            },
+            {
+              "path": "global-error-handler/3/processors/1",
+              "lineNumber": 95
+            },
+            {
+              "path": "global-error-handler/4/processors/0",
+              "lineNumber": 112
+            },
+            {
+              "path": "global-error-handler/2/processors/2",
+              "lineNumber": 77
+            },
+            {
+              "path": "global-error-handler/5/processors/0",
+              "lineNumber": 135
+            },
+            {
+              "path": "global-error-handler/6/processors/0",
+              "lineNumber": 158
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "global-error-handler/1/processors/0",
+              "lineNumber": 43
+            },
+            {
+              "path": "global-error-handler/6/processors/1",
+              "lineNumber": 164
+            },
+            {
+              "path": "global-error-handler/2/processors/0",
+              "lineNumber": 66
+            },
+            {
+              "path": "global-error-handler/0/processors/2",
+              "lineNumber": 32
+            },
+            {
+              "path": "global-error-handler/5/processors/1",
+              "lineNumber": 141
+            },
+            {
+              "path": "global-error-handler/3/processors/0",
+              "lineNumber": 89
+            },
+            {
+              "path": "global-error-handler/1/processors/2",
+              "lineNumber": 54
+            },
+            {
+              "path": "global-error-handler/1/processors/1",
+              "lineNumber": 49
+            },
+            {
+              "path": "global-error-handler/0/processors/0",
+              "lineNumber": 21
+            },
+            {
+              "path": "global-error-handler/4/processors/1",
+              "lineNumber": 118
+            },
+            {
+              "path": "global-error-handler/5/processors/2",
+              "lineNumber": 146
+            },
+            {
+              "path": "global-error-handler/6/processors/2",
+              "lineNumber": 169
+            },
+            {
+              "path": "global-error-handler/0/processors/1",
+              "lineNumber": 27
+            },
+            {
+              "path": "global-error-handler/2/processors/1",
+              "lineNumber": 72
+            },
+            {
+              "path": "global-error-handler/4/processors/2",
+              "lineNumber": 123
+            },
+            {
+              "path": "global-error-handler/3/processors/2",
+              "lineNumber": 100
+            },
+            {
+              "path": "global-error-handler/3/processors/1",
+              "lineNumber": 95
+            },
+            {
+              "path": "global-error-handler/4/processors/0",
+              "lineNumber": 112
+            },
+            {
+              "path": "global-error-handler/2/processors/2",
+              "lineNumber": 77
+            },
+            {
+              "path": "global-error-handler/5/processors/0",
+              "lineNumber": 135
+            },
+            {
+              "path": "global-error-handler/6/processors/0",
+              "lineNumber": 158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "grade.xml",
+      "weight": 6.875,
+      "flows": [
+        {
+          "name": "get-course-grades-by-courseid-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/5",
+              "lineNumber": 19
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/8",
+              "lineNumber": 34
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 27
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/4",
+              "lineNumber": 18
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/2",
+              "lineNumber": 16
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/0",
+              "lineNumber": 8
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/3",
+              "lineNumber": 17
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 23
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/6",
+              "lineNumber": 20
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/1",
+              "lineNumber": 9
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/5",
+              "lineNumber": 19
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/8",
+              "lineNumber": 34
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 27
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/4",
+              "lineNumber": 18
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/2",
+              "lineNumber": 16
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/0",
+              "lineNumber": 8
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/3",
+              "lineNumber": 17
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/6",
+              "lineNumber": 20
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "get-course-grades-by-courseid-sub-flow/processors/1",
+              "lineNumber": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enrol.xml",
+      "weight": 13.75,
+      "flows": [
+        {
+          "name": "retrieve-course-enrollment-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/3",
+              "lineNumber": 17
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/8",
+              "lineNumber": 34
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/4",
+              "lineNumber": 18
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/1",
+              "lineNumber": 9
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/0",
+              "lineNumber": 8
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/6",
+              "lineNumber": 20
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 23
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/5",
+              "lineNumber": 19
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/2",
+              "lineNumber": 16
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 27
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/3",
+              "lineNumber": 17
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/8",
+              "lineNumber": 34
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/4",
+              "lineNumber": 18
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/1",
+              "lineNumber": 9
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/0",
+              "lineNumber": 8
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/6",
+              "lineNumber": 20
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 23
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/5",
+              "lineNumber": 19
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/2",
+              "lineNumber": 16
+            },
+            {
+              "path": "retrieve-course-enrollment-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 27
+            }
+          ]
+        },
+        {
+          "name": "create-course-enrollment-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "create-course-enrollment-sub-flow/processors/5",
+              "lineNumber": 50
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 57
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/8",
+              "lineNumber": 65
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/1",
+              "lineNumber": 38
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/6",
+              "lineNumber": 51
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/4",
+              "lineNumber": 49
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 58
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/0",
+              "lineNumber": 37
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 54
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/3",
+              "lineNumber": 48
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/2",
+              "lineNumber": 47
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "create-course-enrollment-sub-flow/processors/5",
+              "lineNumber": 50
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 57
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/8",
+              "lineNumber": 65
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/1",
+              "lineNumber": 38
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/6",
+              "lineNumber": 51
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/4",
+              "lineNumber": 49
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 58
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/0",
+              "lineNumber": 37
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/3",
+              "lineNumber": 48
+            },
+            {
+              "path": "create-course-enrollment-sub-flow/processors/2",
+              "lineNumber": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "canvas.xml",
+      "weight": 10.0,
+      "flows": [
+        {
+          "name": "request-canvas-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/4/route/1/processors/0",
+              "lineNumber": 82
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/2",
+              "lineNumber": 42
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/0/processors/0",
+              "lineNumber": 97
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/errorHandler/0/processors/1",
+              "lineNumber": 136
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/0/processors/1",
+              "lineNumber": 102
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/1/processors/1",
+              "lineNumber": 117
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/0",
+              "lineNumber": 14
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/2",
+              "lineNumber": 144
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/errorHandler/0/processors/0",
+              "lineNumber": 131
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/3",
+              "lineNumber": 54
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/4/route/0/processors/2",
+              "lineNumber": 76
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/1",
+              "lineNumber": 37
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/1/processors/0",
+              "lineNumber": 112
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/4/route/0/processors/1",
+              "lineNumber": 71
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/0",
+              "lineNumber": 31
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/4/route/0/processors/0",
+              "lineNumber": 65
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/4/route/1/processors/0",
+              "lineNumber": 82
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/2",
+              "lineNumber": 42
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/0/processors/0",
+              "lineNumber": 97
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/errorHandler/0/processors/1",
+              "lineNumber": 136
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/0/processors/1",
+              "lineNumber": 102
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/1/processors/1",
+              "lineNumber": 117
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/0",
+              "lineNumber": 14
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/2",
+              "lineNumber": 144
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/errorHandler/0/processors/0",
+              "lineNumber": 131
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/3",
+              "lineNumber": 54
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/1",
+              "lineNumber": 37
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/errorHandler/1/processors/0",
+              "lineNumber": 112
+            },
+            {
+              "path": "request-canvas-sub-flow/processors/1/processors/0/processors/0/processors/0",
+              "lineNumber": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "user.xml",
+      "weight": 21.25,
+      "flows": [
+        {
+          "name": "get-user-by-userid-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 239
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 253
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/6",
+              "lineNumber": 229
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 247
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/2",
+              "lineNumber": 207
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/0",
+              "lineNumber": 191
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/5",
+              "lineNumber": 223
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/1",
+              "lineNumber": 197
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/8",
+              "lineNumber": 262
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/4",
+              "lineNumber": 219
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/3",
+              "lineNumber": 213
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 239
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 253
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/6",
+              "lineNumber": 229
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 247
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/2",
+              "lineNumber": 207
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/0",
+              "lineNumber": 191
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/5",
+              "lineNumber": 223
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/1",
+              "lineNumber": 197
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/8",
+              "lineNumber": 262
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/4",
+              "lineNumber": 219
+            },
+            {
+              "path": "get-user-by-userid-sub-flow/processors/3",
+              "lineNumber": 213
+            }
+          ]
+        },
+        {
+          "name": "get-user-by-criteria-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/0/processors/0",
+              "lineNumber": 105
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/1/processors/1",
+              "lineNumber": 169
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/5",
+              "lineNumber": 145
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/1",
+              "lineNumber": 94
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/2",
+              "lineNumber": 129
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/0",
+              "lineNumber": 88
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/0/processors/0",
+              "lineNumber": 155
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/4",
+              "lineNumber": 139
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/3",
+              "lineNumber": 135
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/3",
+              "lineNumber": 180
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/1",
+              "lineNumber": 123
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/1/processors/0",
+              "lineNumber": 163
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/0",
+              "lineNumber": 113
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/1/processors/1",
+              "lineNumber": 169
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/5",
+              "lineNumber": 145
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/1",
+              "lineNumber": 94
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/2",
+              "lineNumber": 129
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/0",
+              "lineNumber": 88
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/0/processors/0",
+              "lineNumber": 155
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/4",
+              "lineNumber": 139
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/3",
+              "lineNumber": 135
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/3",
+              "lineNumber": 180
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/1",
+              "lineNumber": 123
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/6/route/1/processors/0",
+              "lineNumber": 163
+            },
+            {
+              "path": "get-user-by-criteria-sub-flow/processors/2/route/1/processors/0",
+              "lineNumber": 113
+            }
+          ]
+        },
+        {
+          "name": "create-user-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "create-user-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 69
+            },
+            {
+              "path": "create-user-sub-flow/processors/3",
+              "lineNumber": 36
+            },
+            {
+              "path": "create-user-sub-flow/processors/5",
+              "lineNumber": 46
+            },
+            {
+              "path": "create-user-sub-flow/processors/2",
+              "lineNumber": 30
+            },
+            {
+              "path": "create-user-sub-flow/processors/1",
+              "lineNumber": 19
+            },
+            {
+              "path": "create-user-sub-flow/processors/6",
+              "lineNumber": 52
+            },
+            {
+              "path": "create-user-sub-flow/processors/4",
+              "lineNumber": 42
+            },
+            {
+              "path": "create-user-sub-flow/processors/8",
+              "lineNumber": 78
+            },
+            {
+              "path": "create-user-sub-flow/processors/0",
+              "lineNumber": 13
+            },
+            {
+              "path": "create-user-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 62
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "create-user-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 69
+            },
+            {
+              "path": "create-user-sub-flow/processors/3",
+              "lineNumber": 36
+            },
+            {
+              "path": "create-user-sub-flow/processors/5",
+              "lineNumber": 46
+            },
+            {
+              "path": "create-user-sub-flow/processors/2",
+              "lineNumber": 30
+            },
+            {
+              "path": "create-user-sub-flow/processors/1",
+              "lineNumber": 19
+            },
+            {
+              "path": "create-user-sub-flow/processors/6",
+              "lineNumber": 52
+            },
+            {
+              "path": "create-user-sub-flow/processors/4",
+              "lineNumber": 42
+            },
+            {
+              "path": "create-user-sub-flow/processors/8",
+              "lineNumber": 78
+            },
+            {
+              "path": "create-user-sub-flow/processors/0",
+              "lineNumber": 13
+            },
+            {
+              "path": "create-user-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "api.xml",
+      "weight": 10.625,
+      "flows": [
+        {
+          "name": "post:\\enrol:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "post:\\enrol:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 114
+            },
+            {
+              "path": "post:\\enrol:application\\json:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 120
+            }
+          ],
+          "coveredLocations": []
+        },
+        {
+          "name": "get:\\course:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\course:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 80
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get:\\course:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 80
+            }
+          ]
+        },
+        {
+          "name": "get:\\course\\(courseid)\\gradebook:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\course\\(courseid)\\gradebook:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 131
+            },
+            {
+              "path": "get:\\course\\(courseid)\\gradebook:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 126
+            }
+          ],
+          "coveredLocations": []
+        },
+        {
+          "name": "get:\\user\\(userid):heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\user\\(userid):heaCanvasSapiConfig/processors/1",
+              "lineNumber": 66
+            },
+            {
+              "path": "get:\\user\\(userid):heaCanvasSapiConfig/processors/0",
+              "lineNumber": 61
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get:\\user\\(userid):heaCanvasSapiConfig/processors/1",
+              "lineNumber": 66
+            },
+            {
+              "path": "get:\\user\\(userid):heaCanvasSapiConfig/processors/0",
+              "lineNumber": 61
+            }
+          ]
+        },
+        {
+          "name": "post:\\course:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "post:\\course:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 86
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "post:\\course:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 86
+            }
+          ]
+        },
+        {
+          "name": "put:\\user:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "put:\\user:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 26
+            }
+          ],
+          "coveredLocations": []
+        },
+        {
+          "name": "hea-canvas-sapi-main",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "hea-canvas-sapi-main/processors/0",
+              "lineNumber": 22
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "hea-canvas-sapi-main/processors/0",
+              "lineNumber": 22
+            }
+          ]
+        },
+        {
+          "name": "post:\\user:application\\json:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "post:\\user:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 74
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "post:\\user:application\\json:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 74
+            }
+          ]
+        },
+        {
+          "name": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 103
+            },
+            {
+              "path": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 108
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 103
+            },
+            {
+              "path": "get:\\course\\(courseid)\\enrollment:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 108
+            }
+          ]
+        },
+        {
+          "name": "get:\\health:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\health:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 45
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get:\\health:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 45
+            }
+          ]
+        },
+        {
+          "name": "get:\\user:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\user:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 53
+            }
+          ],
+          "coveredLocations": []
+        },
+        {
+          "name": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig",
+          "type": "FLOW",
+          "locations": [
+            {
+              "path": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 92
+            },
+            {
+              "path": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 97
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig/processors/0",
+              "lineNumber": 92
+            },
+            {
+              "path": "get:\\course\\(courseid)\\assignment:heaCanvasSapiConfig/processors/1",
+              "lineNumber": 97
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "health.xml",
+      "weight": 1.875,
+      "flows": [
+        {
+          "name": "health-check-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "health-check-sub-flow/processors/2",
+              "lineNumber": 33
+            },
+            {
+              "path": "health-check-sub-flow/processors/1",
+              "lineNumber": 20
+            },
+            {
+              "path": "health-check-sub-flow/processors/0",
+              "lineNumber": 14
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "health-check-sub-flow/processors/2",
+              "lineNumber": 33
+            },
+            {
+              "path": "health-check-sub-flow/processors/1",
+              "lineNumber": 20
+            },
+            {
+              "path": "health-check-sub-flow/processors/0",
+              "lineNumber": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "assignment.xml",
+      "weight": 6.875,
+      "flows": [
+        {
+          "name": "get-assignments-by-courseid-sub-flow",
+          "type": "SUB_FLOW",
+          "locations": [
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/3",
+              "lineNumber": 20
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/8",
+              "lineNumber": 37
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/4",
+              "lineNumber": 21
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/0",
+              "lineNumber": 10
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/6",
+              "lineNumber": 23
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/1",
+              "lineNumber": 11
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 29
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/5",
+              "lineNumber": 22
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/2",
+              "lineNumber": 19
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 30
+            }
+          ],
+          "coveredLocations": [
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/3",
+              "lineNumber": 20
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/8",
+              "lineNumber": 37
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/4",
+              "lineNumber": 21
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/0/processors/0",
+              "lineNumber": 26
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/0",
+              "lineNumber": 10
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/6",
+              "lineNumber": 23
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/1",
+              "lineNumber": 11
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/1/processors/0",
+              "lineNumber": 29
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/5",
+              "lineNumber": 22
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/2",
+              "lineNumber": 19
+            },
+            {
+              "path": "get-assignments-by-courseid-sub-flow/processors/7/route/1/processors/1",
+              "lineNumber": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2808 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>MUnit Coverage Report</title>
+    <link rel="stylesheet" type="text/css" href="./assets/styles/mulesoft-styles.css">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/tsorter.css">
+</head>
+<body>
+<div class="mulesoft-topbar">
+    <div class="mulesoft-appbar">
+        <div class="muleicon muleicon-logo"></div>
+        <div class="anypoint-brand">MUnit Coverage Report - user.xml</div>
+    </div>
+</div>
+
+<div class="col-md-2 col-md-offset-1 sidemenu">
+    <ul class="sidemenu-back">
+        <li><a href="./summary.html">Resources</a></li>
+    </ul>
+</div>
+
+<div class="col-md-8">
+    <h2 class="text-bold">Resource Coverage - #Processors 33 / 34</h2>
+    <div class="progress">
+        <span>97.06%</span>
+        <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="97.059" aria-valuemin="0"
+             aria-valuemax="100" style="width: 97.059%;">
+        </div>
+    </div>
+    <ul class="list-unstyled">
+        <li><h4><b>Required Resource Coverage :</b>
+            N/A
+        </h4></li>
+        <li><h4><b>Required Container Coverage :</b>
+            N/A
+        </h4></li>
+    </ul>
+    <h2 class="text-bold">Containers</h2>
+    <table id="resources_table" class="table table-featured table-hover sortable">
+        <thead>
+        <tr>
+            <th colspan="2">Name</th>
+            <th>Type</th>
+            <th data-tsorter="numeric">#Covered Processors</th>
+            <th data-tsorter="numeric">#Processors</th>
+            <th data-tsorter="coverage">Coverage*</th>
+        </tr>
+        </thead>
+        <tbody id="table-body">
+        <tr>
+            <td colspan="2">get-user-by-userid-sub-flow</td>
+            <td>Sub flow</td>
+            <td>11</td>
+            <td>11</td>
+            <td>
+                <div class="progress">
+                    <span>100%</span>
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="100"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 100%;">
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">get-user-by-criteria-sub-flow</td>
+            <td>Sub flow</td>
+            <td>12</td>
+            <td>13</td>
+            <td>
+                <div class="progress">
+                    <span>92.31%</span>
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="92.308"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 92.308%;">
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">create-user-sub-flow</td>
+            <td>Sub flow</td>
+            <td>10</td>
+            <td>10</td>
+            <td>
+                <div class="progress">
+                    <span>100%</span>
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="100"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 100%;">
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <table>
+            <tbody>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        1
+                    </td>
+                    <td>
+
+                            &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        2
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        3
+                    </td>
+                    <td>
+
+                            &lt;mule
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        4
+                    </td>
+                    <td>
+
+                              xmlns:ee=&quot;http://www.mulesoft.org/schema/mule/ee/core&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        5
+                    </td>
+                    <td>
+
+                              xmlns=&quot;http://www.mulesoft.org/schema/mule/core&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        6
+                    </td>
+                    <td>
+
+                              xmlns:doc=&quot;http://www.mulesoft.org/schema/mule/documentation&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        7
+                    </td>
+                    <td>
+
+                              xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        8
+                    </td>
+                    <td>
+
+                              xsi:schemaLocation=&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        9
+                    </td>
+                    <td>
+
+                            http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        10
+                    </td>
+                    <td>
+
+                              &lt;sub-flow
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        11
+                    </td>
+                    <td>
+
+                                name=&quot;create-user-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        12
+                    </td>
+                    <td>
+
+                                doc:id=&quot;42b34554-c45f-4f87-9424-dfe255f88061&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        13
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        14
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        15
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Start Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        16
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;25130fd5-0704-4a0e-a9a3-877849feb7d7&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        17
+                    </td>
+                    <td>
+
+                                  message=&quot;Start create-user-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        18
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        19
+                    </td>
+                    <td>
+
+                                &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        20
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Create User Payload and Path Variable&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        21
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;f551f572-07b6-4469-954d-d4f62ee36cd9&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        22
+                    </td>
+                    <td>
+
+                                  &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        23
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-payload resource=&quot;dwl/create-user-request.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        24
+                    </td>
+                    <td>
+
+                                  &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        25
+                    </td>
+                    <td>
+
+                                  &lt;ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        26
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;method&quot;&gt;&lt;![CDATA[&quot;POST&quot;]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        27
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;canvasPath&quot;&gt;&lt;![CDATA[p(&#39;canvas.user.endpoint&#39;)]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        28
+                    </td>
+                    <td>
+
+                                  &lt;/ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        29
+                    </td>
+                    <td>
+
+                                &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        30
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        31
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        32
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        33
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;14eee2fa-ebd8-42ff-a058-ff22934376ea&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        34
+                    </td>
+                    <td>
+
+                                  message=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        35
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        36
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        37
+                    </td>
+                    <td>
+
+                                  level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        38
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;DEBUG:Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        39
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;ec7b734a-45e2-4d77-9b85-653142f1aba4&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        40
+                    </td>
+                    <td>
+
+                                  message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        41
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        42
+                    </td>
+                    <td>
+
+                                &lt;flow-ref
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        43
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;request-canvas-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        44
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;ef05781f-a800-47a3-9614-72847989a79b&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        45
+                    </td>
+                    <td>
+
+                                  name=&quot;request-canvas-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        46
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        47
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        48
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        49
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;c1a66a56-690f-4df8-93f2-fb3f61d2948d&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        50
+                    </td>
+                    <td>
+
+                                  message=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        51
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        52
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        53
+                    </td>
+                    <td>
+
+                                  level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        54
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;DEBUG:After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        55
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;1d362fd1-d222-4ee1-b3fb-d0578ffd4766&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        56
+                    </td>
+                    <td>
+
+                                  message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        57
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        58
+                    </td>
+                    <td>
+
+                                &lt;choice
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        59
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Choice&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        60
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;4cd94b62-853a-4e8d-a4fa-525433acf0f3&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        61
+                    </td>
+                    <td>
+
+                                  &lt;when expression=&quot;#[vars.isError == true]&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        62
+                    </td>
+                    <td>
+
+                                    &lt;raise-error
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        63
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;CANVAS_SAPI:CREATE_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        64
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;01a5d4f2-b538-499e-a42f-0b8507f3c9bd&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        65
+                    </td>
+                    <td>
+
+                                      type=&quot;CANVAS_SAPI:CREATE_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        66
+                    </td>
+                    <td>
+
+                                      description=&quot;#[payload]&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        67
+                    </td>
+                    <td>
+
+                                  &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        68
+                    </td>
+                    <td>
+
+                                  &lt;otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        69
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        70
+                    </td>
+                    <td>
+
+                                      level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        71
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;INFO Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        72
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;3b92a2e1-e45c-4caf-927e-2c05b4b299f1&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        73
+                    </td>
+                    <td>
+
+                                      message=&quot;User created successfully&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        74
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        75
+                    </td>
+                    <td>
+
+                                  &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        76
+                    </td>
+                    <td>
+
+                                &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        77
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        78
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        79
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        80
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;End Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        81
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;ee531405-360c-4bab-b670-6bd966ab5e3e&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        82
+                    </td>
+                    <td>
+
+                                  message=&quot;End create-user-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        83
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.create-user-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        84
+                    </td>
+                    <td>
+
+                              &lt;/sub-flow&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        85
+                    </td>
+                    <td>
+
+                              &lt;sub-flow
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        86
+                    </td>
+                    <td>
+
+                                name=&quot;get-user-by-criteria-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        87
+                    </td>
+                    <td>
+
+                                doc:id=&quot;a0c01842-75a3-43a0-818a-cb4a4ec7aa2a&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        88
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        89
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        90
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Start Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        91
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;38c8973e-f913-41cf-942a-b57fc7a16d3e&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        92
+                    </td>
+                    <td>
+
+                                  message=&quot;Start get-user-by-criteria-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        93
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        94
+                    </td>
+                    <td>
+
+                                &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        95
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Get User Payload&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        96
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;5d985488-686e-4c09-92e3-21b564d256f8&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        97
+                    </td>
+                    <td>
+
+                                  &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        98
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-payload resource=&quot;dwl/get-user-request.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        99
+                    </td>
+                    <td>
+
+                                  &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        100
+                    </td>
+                    <td>
+
+                                &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        101
+                    </td>
+                    <td>
+
+                                &lt;choice
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        102
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Check Payload&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        103
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;032f3032-a94d-4eee-ace5-1323076e43fd&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        104
+                    </td>
+                    <td>
+
+                                  &lt;when expression=&#39;#[!isEmpty(payload.message)]&#39;&gt;
+                    </td>
+                </tr>
+                    <tr class="uncovered">
+
+                    <td class="code-line">
+                        105
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        106
+                    </td>
+                    <td>
+
+                                      level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        107
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;INFO Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        108
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;4d374d23-d26c-4a4b-8b71-b1535f47e3e1&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        109
+                    </td>
+                    <td>
+
+                                      message=&quot;Invalid search criteria&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        110
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        111
+                    </td>
+                    <td>
+
+                                  &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        112
+                    </td>
+                    <td>
+
+                                  &lt;otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        113
+                    </td>
+                    <td>
+
+                                    &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        114
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;Set Variables&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        115
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;22a16830-7ebd-4237-89bc-8fde6fa1b490&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        116
+                    </td>
+                    <td>
+
+                                      &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        117
+                    </td>
+                    <td>
+
+                                      &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        118
+                    </td>
+                    <td>
+
+                                      &lt;ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        119
+                    </td>
+                    <td>
+
+                                        &lt;ee:set-variable variableName=&quot;method&quot;&gt;&lt;![CDATA[&quot;GET&quot;]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        120
+                    </td>
+                    <td>
+
+                                        &lt;ee:set-variable variableName=&quot;canvasPath&quot;&gt;&lt;![CDATA[output application/json --- p(&#39;canvas.user.endpoint&#39;) ++ &quot;?search_term=&quot; ++ payload.key]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        121
+                    </td>
+                    <td>
+
+                                      &lt;/ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        122
+                    </td>
+                    <td>
+
+                                    &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        123
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        124
+                    </td>
+                    <td>
+
+                                      level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        125
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        126
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;a789ed3d-961c-4b20-8c6d-e4ef4a460cce&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        127
+                    </td>
+                    <td>
+
+                                      message=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        128
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        129
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        130
+                    </td>
+                    <td>
+
+                                      level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        131
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;DEBUG: Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        132
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;71147ca0-fef2-4142-966c-47266446b6ec&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        133
+                    </td>
+                    <td>
+
+                                      message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        134
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        135
+                    </td>
+                    <td>
+
+                                    &lt;flow-ref
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        136
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;request-canvas-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        137
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;039bc8da-3e94-4f5b-9b49-3d9bd84180a4&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        138
+                    </td>
+                    <td>
+
+                                      name=&quot;request-canvas-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        139
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        140
+                    </td>
+                    <td>
+
+                                      level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        141
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        142
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;7050e5e5-2add-4b3c-9dec-d1aa5be79114&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        143
+                    </td>
+                    <td>
+
+                                      message=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        144
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        145
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        146
+                    </td>
+                    <td>
+
+                                      level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        147
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;DEBUG: After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        148
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;16635619-bd20-4a38-8ba5-50934afa002e&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        149
+                    </td>
+                    <td>
+
+                                      message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        150
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        151
+                    </td>
+                    <td>
+
+                                    &lt;choice
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        152
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;Is Error Check&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        153
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;9973ba9d-fde1-4ecf-80f8-7313e1e3fa16&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        154
+                    </td>
+                    <td>
+
+                                      &lt;when expression=&quot;#[vars.isError == true]&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        155
+                    </td>
+                    <td>
+
+                                        &lt;raise-error
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        156
+                    </td>
+                    <td>
+
+                                          doc:name=&quot;CANVAS_SAPI:GET_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        157
+                    </td>
+                    <td>
+
+                                          doc:id=&quot;9e60a756-13b5-4133-abea-f9240f9a10cd&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        158
+                    </td>
+                    <td>
+
+                                          type=&quot;CANVAS_SAPI:GET_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        159
+                    </td>
+                    <td>
+
+                                          description=&quot;#[payload]&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        160
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        161
+                    </td>
+                    <td>
+
+                                      &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        162
+                    </td>
+                    <td>
+
+                                      &lt;otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        163
+                    </td>
+                    <td>
+
+                                        &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        164
+                    </td>
+                    <td>
+
+                                          level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        165
+                    </td>
+                    <td>
+
+                                          doc:name=&quot;INFO Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        166
+                    </td>
+                    <td>
+
+                                          doc:id=&quot;99e33a19-4581-4937-aa4c-990f31c20da3&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        167
+                    </td>
+                    <td>
+
+                                          message=&quot;User details fetched successfully&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        168
+                    </td>
+                    <td>
+
+                                          category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        169
+                    </td>
+                    <td>
+
+                                        &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        170
+                    </td>
+                    <td>
+
+                                          doc:name=&quot;Response Payload&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        171
+                    </td>
+                    <td>
+
+                                          doc:id=&quot;a31a9c25-347d-4925-b4d1-937f5d136d5c&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        172
+                    </td>
+                    <td>
+
+                                          &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        173
+                    </td>
+                    <td>
+
+                                            &lt;ee:set-payload resource=&quot;dwl/get-user-response.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        174
+                    </td>
+                    <td>
+
+                                          &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        175
+                    </td>
+                    <td>
+
+                                        &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        176
+                    </td>
+                    <td>
+
+                                      &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        177
+                    </td>
+                    <td>
+
+                                    &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        178
+                    </td>
+                    <td>
+
+                                  &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        179
+                    </td>
+                    <td>
+
+                                &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        180
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        181
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        182
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;End Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        183
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;4efef975-2908-4778-ad55-15050eb8eb9c&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        184
+                    </td>
+                    <td>
+
+                                  message=&quot;End get-user-by-id-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        185
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-criteria-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        186
+                    </td>
+                    <td>
+
+                              &lt;/sub-flow&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        187
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        188
+                    </td>
+                    <td>
+
+                              &lt;sub-flow
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        189
+                    </td>
+                    <td>
+
+                                name=&quot;get-user-by-userid-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        190
+                    </td>
+                    <td>
+
+                                doc:id=&quot;8b705fe1-b6ff-4a5c-998b-b9f32829a70a&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        191
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        192
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        193
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Start Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        194
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;dccc6805-bd4f-477c-a647-be0a5730225c&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        195
+                    </td>
+                    <td>
+
+                                  message=&quot;Start get-user-by-userid-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        196
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        197
+                    </td>
+                    <td>
+
+                                &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        198
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Set Variables&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        199
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;8cfe4303-6f05-4e1f-84e3-931449a0a473&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        200
+                    </td>
+                    <td>
+
+                                  &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        201
+                    </td>
+                    <td>
+
+                                  &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        202
+                    </td>
+                    <td>
+
+                                  &lt;ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        203
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;method&quot;&gt;&lt;![CDATA[&quot;GET&quot;]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        204
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;canvasPath&quot;&gt;&lt;![CDATA[output application/json --- p(&#39;canvas.user.get-endpoint&#39;) ++ &quot;/&quot; ++ attributes.uriParams.userid]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        205
+                    </td>
+                    <td>
+
+                                  &lt;/ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        206
+                    </td>
+                    <td>
+
+                                &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        207
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        208
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        209
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        210
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;d5b2fcb2-18dc-42c1-a053-2032fe8b9306&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        211
+                    </td>
+                    <td>
+
+                                  message=&quot;Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        212
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        213
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        214
+                    </td>
+                    <td>
+
+                                  level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        215
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;DEBUG: Before Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        216
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;2899eb9d-7988-44b4-8cbe-e7d92cf056aa&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        217
+                    </td>
+                    <td>
+
+                                  message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        218
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        219
+                    </td>
+                    <td>
+
+                                &lt;flow-ref
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        220
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;request-canvas-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        221
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;1c936d91-1fad-4957-b3bf-d43f8951b0d9&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        222
+                    </td>
+                    <td>
+
+                                  name=&quot;request-canvas-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        223
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        224
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        225
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        226
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;21128383-a450-49df-9e91-492f4aa6e40f&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        227
+                    </td>
+                    <td>
+
+                                  message=&quot;After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        228
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        229
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        230
+                    </td>
+                    <td>
+
+                                  level=&quot;DEBUG&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        231
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;DEBUG: After Request Canvas Call&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        232
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;9c780b1e-2be3-4c98-9d1b-507d54d7e15a&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        233
+                    </td>
+                    <td>
+
+                                  message=&quot;#[payload]&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        234
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        235
+                    </td>
+                    <td>
+
+                                &lt;choice
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        236
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;Is Error Check&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        237
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;8ad28ce9-c36e-4e57-afad-9760f859eb17&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        238
+                    </td>
+                    <td>
+
+                                  &lt;when expression=&quot;#[vars.isError == true]&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        239
+                    </td>
+                    <td>
+
+                                    &lt;raise-error
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        240
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;CANVAS_SAPI:GET_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        241
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;7e6a6ae8-0dff-4373-99b4-acd0cfff2182&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        242
+                    </td>
+                    <td>
+
+                                      type=&quot;CANVAS_SAPI:GET_USER_FAILED&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        243
+                    </td>
+                    <td>
+
+                                      description=&quot;#[payload]&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        244
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        245
+                    </td>
+                    <td>
+
+                                  &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        246
+                    </td>
+                    <td>
+
+                                  &lt;otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        247
+                    </td>
+                    <td>
+
+                                    &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        248
+                    </td>
+                    <td>
+
+                                      level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        249
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;INFO Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        250
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;e31ca972-9db9-4b09-b4c7-32893eef6072&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        251
+                    </td>
+                    <td>
+
+                                      message=&quot;User details fetched successfully&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        252
+                    </td>
+                    <td>
+
+                                      category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        253
+                    </td>
+                    <td>
+
+                                    &lt;ee:transform
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        254
+                    </td>
+                    <td>
+
+                                      doc:name=&quot;Response Payload&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        255
+                    </td>
+                    <td>
+
+                                      doc:id=&quot;522f0249-45e3-4fe5-aa96-5d8714a6d498&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        256
+                    </td>
+                    <td>
+
+                                      &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        257
+                    </td>
+                    <td>
+
+                                        &lt;ee:set-payload resource=&quot;dwl/get-user-byid-response.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        258
+                    </td>
+                    <td>
+
+                                      &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        259
+                    </td>
+                    <td>
+
+                                    &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        260
+                    </td>
+                    <td>
+
+                                  &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        261
+                    </td>
+                    <td>
+
+                                &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        262
+                    </td>
+                    <td>
+
+                                &lt;logger
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        263
+                    </td>
+                    <td>
+
+                                  level=&quot;INFO&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        264
+                    </td>
+                    <td>
+
+                                  doc:name=&quot;End Logger&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        265
+                    </td>
+                    <td>
+
+                                  doc:id=&quot;19a007b4-92f4-4591-9d23-828b894b7aed&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        266
+                    </td>
+                    <td>
+
+                                  message=&quot;End get-user-by-userid-sub-flow&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        267
+                    </td>
+                    <td>
+
+                                  category=&quot;${logger.category}.get-user-by-userid-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        268
+                    </td>
+                    <td>
+
+                              &lt;/sub-flow&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        269
+                    </td>
+                    <td>
+
+                            &lt;/mule&gt;
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        </tbody>
+    </table>
+    <h4>(*) Number of processors executed during test</h4>
+</div>
+<script type="text/javascript" src="./assets/js/tsorter.min.js"></script>
+<script type="text/javascript">
+    function init() {
+        var sorter = tsorter.create('resources_table', 0, {
+            coverage: function (row) {
+                var cov = this.getCell(row).childNodes[1].childNodes[3].attributes['aria-valuenow'].textContent;
+                return parseFloat(cov.substring(cov[0].length - 1), 10);
+            }
+        });
+    }
+
+    window.onload = init;
+
+</script>
+</body>
+</html>

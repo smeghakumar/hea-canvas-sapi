@@ -1,0 +1,14 @@
+SUCCESS - Test api-test-suite-not-implemented finished Successfully.
+SUCCESS - Test api-test-suite-unsupported-media-type finished Successfully.
+SUCCESS - Test get-course-courseid-assignment finished Successfully.
+SUCCESS - Test api-test-suite-hea-canvas-sapi-bad-request finished Successfully.
+SUCCESS - Test api-test-suite-not-acceptable finished Successfully.
+SUCCESS - Test api-test-suite-not-found finished Successfully.
+SUCCESS - Test get-course-courseid-enrollment finished Successfully.
+SUCCESS - Test get-course finished Successfully.
+SUCCESS - Test api-test-suite-method-not-allowed finished Successfully.
+SUCCESS - Test post-course finished Successfully.
+
+==============================================================================
+Tests run: 10 - Failures: 0 - Errors: 0 - Skipped: 0 - Time elapsed: 2.925 sec
+==============================================================================

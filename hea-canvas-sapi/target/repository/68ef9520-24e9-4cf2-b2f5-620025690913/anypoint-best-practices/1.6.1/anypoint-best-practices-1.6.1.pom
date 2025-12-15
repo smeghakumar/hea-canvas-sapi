@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>68ef9520-24e9-4cf2-b2f5-620025690913</groupId>
+  <artifactId>anypoint-best-practices</artifactId>
+  <version>1.6.1</version>
+  <name>Anypoint Best Practices</name>
+  <description>Ruleset with over 30 best practices for APIs</description>
+  <properties>
+    <tags>specification</tags>
+    <mainFile>ruleset.yaml</mainFile>
+  </properties>
+  <repositories>
+    <repository>
+      <id>anypoint-exchange</id>
+      <url>https://maven.anypoint.mulesoft.com/api/v3/maven</url>
+    </repository>
+  </repositories>
+</project>

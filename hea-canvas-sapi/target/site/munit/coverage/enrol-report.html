@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>MUnit Coverage Report</title>
+    <link rel="stylesheet" type="text/css" href="./assets/styles/mulesoft-styles.css">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/tsorter.css">
+</head>
+<body>
+<div class="mulesoft-topbar">
+    <div class="mulesoft-appbar">
+        <div class="muleicon muleicon-logo"></div>
+        <div class="anypoint-brand">MUnit Coverage Report - enrol.xml</div>
+    </div>
+</div>
+
+<div class="col-md-2 col-md-offset-1 sidemenu">
+    <ul class="sidemenu-back">
+        <li><a href="./summary.html">Resources</a></li>
+    </ul>
+</div>
+
+<div class="col-md-8">
+    <h2 class="text-bold">Resource Coverage - #Processors 21 / 22</h2>
+    <div class="progress">
+        <span>95.45%</span>
+        <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="95.455" aria-valuemin="0"
+             aria-valuemax="100" style="width: 95.455%;">
+        </div>
+    </div>
+    <ul class="list-unstyled">
+        <li><h4><b>Required Resource Coverage :</b>
+            N/A
+        </h4></li>
+        <li><h4><b>Required Container Coverage :</b>
+            N/A
+        </h4></li>
+    </ul>
+    <h2 class="text-bold">Containers</h2>
+    <table id="resources_table" class="table table-featured table-hover sortable">
+        <thead>
+        <tr>
+            <th colspan="2">Name</th>
+            <th>Type</th>
+            <th data-tsorter="numeric">#Covered Processors</th>
+            <th data-tsorter="numeric">#Processors</th>
+            <th data-tsorter="coverage">Coverage*</th>
+        </tr>
+        </thead>
+        <tbody id="table-body">
+        <tr>
+            <td colspan="2">retrieve-course-enrollment-sub-flow</td>
+            <td>Sub flow</td>
+            <td>11</td>
+            <td>11</td>
+            <td>
+                <div class="progress">
+                    <span>100%</span>
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="100"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 100%;">
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">create-course-enrollment-sub-flow</td>
+            <td>Sub flow</td>
+            <td>10</td>
+            <td>11</td>
+            <td>
+                <div class="progress">
+                    <span>90.91%</span>
+                    <div class="progress-bar progress-bar-success" role="progressbar" aria-valuenow="90.909"
+                         aria-valuemin="0" aria-valuemax="100" style="width: 90.909%;">
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <table>
+            <tbody>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        1
+                    </td>
+                    <td>
+
+                            &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        2
+                    </td>
+                    <td>
+
+                            
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        3
+                    </td>
+                    <td>
+
+                            &lt;mule xmlns:ee=&quot;http://www.mulesoft.org/schema/mule/ee/core&quot; xmlns=&quot;http://www.mulesoft.org/schema/mule/core&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        4
+                    </td>
+                    <td style="text-indent:10px">
+
+                            	xmlns:doc=&quot;http://www.mulesoft.org/schema/mule/documentation&quot;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        5
+                    </td>
+                    <td style="text-indent:10px">
+
+                            	xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot; xsi:schemaLocation=&quot;http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        6
+                    </td>
+                    <td>
+
+                            http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        7
+                    </td>
+                    <td>
+
+                              &lt;sub-flow name=&quot;retrieve-course-enrollment-sub-flow&quot; doc:id=&quot;26d5410a-9dc7-4250-83c5-c8b65a67a754&quot; &gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        8
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;Start Logger&quot; doc:id=&quot;90f3f519-08be-4f8f-9a5c-51558ffc9969&quot; message=&quot;Start retrieve-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        9
+                    </td>
+                    <td>
+
+                                &lt;ee:transform doc:name=&quot;Retrieve Course  Enrollment Request Payload&quot; doc:id=&quot;8de0af6a-89b2-4db4-abe5-d550f31d6de0&quot; &gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        10
+                    </td>
+                    <td>
+
+                                  &lt;ee:message /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        11
+                    </td>
+                    <td>
+
+                                  &lt;ee:variables &gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        12
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;method&quot; &gt;&lt;![CDATA[&quot;GET&quot;]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        13
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable resource=&quot;dwl/retrieve-course-enrol-request.dwl&quot; variableName=&quot;canvasPath&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        14
+                    </td>
+                    <td>
+
+                                  &lt;/ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        15
+                    </td>
+                    <td>
+
+                                &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        16
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;Before Canvas call&quot; doc:id=&quot;75b77c82-51f5-46dd-9dc3-098c304229c5&quot; message=&quot;Before retrieve-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        17
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;DEBUG&quot; doc:name=&quot;DEBUG: Before Canvas call&quot; doc:id=&quot;68fc18f4-d03f-439f-ab70-d582b93545e7&quot; message=&quot;#[payload]&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        18
+                    </td>
+                    <td>
+
+                                &lt;flow-ref doc:name=&quot;request-canvas-sub-flow&quot; doc:id=&quot;c752960d-ab50-4b1d-ae2c-7549dca99ec4&quot; name=&quot;request-canvas-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        19
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;After Canvas call&quot; doc:id=&quot;7ce04d41-ef3a-4c3b-a2df-3dde73c3cf32&quot; message=&quot;After retrieve-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        20
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;DEBUG&quot; doc:name=&quot;DEBUG: After Canvas call&quot; doc:id=&quot;cff8d015-86e0-409e-8f55-15f12c36deaf&quot; message=&quot;#[payload]&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        21
+                    </td>
+                    <td>
+
+                                &lt;choice doc:name=&quot;isError&quot; doc:id=&quot;e61f8692-b10f-4c37-97ae-2a0bb59080a2&quot; &gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        22
+                    </td>
+                    <td>
+
+                                  &lt;when expression=&quot;#[vars.isError == true]&quot; &gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        23
+                    </td>
+                    <td>
+
+                                    &lt;raise-error doc:name=&quot;CANVAS_SAPI:ENROLLMENT_NOT_FOUND&quot; doc:id=&quot;94ab2ea0-6397-4ebb-a8c1-d0e41de91ad8&quot; type=&quot;CANVAS_SAPI:ENROLLMENT_NOT_FOUND&quot; description=&quot;#[payload]&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        24
+                    </td>
+                    <td>
+
+                                  &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        25
+                    </td>
+                    <td>
+
+                                  &lt;otherwise &gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        26
+                    </td>
+                    <td>
+
+                                    &lt;logger level=&quot;INFO&quot; doc:name=&quot;INFO Logger&quot; doc:id=&quot;e9fc2c2a-8c23-4971-bbe6-fc1cc7b0cf48&quot; message=&quot;Course retrieved successfully&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        27
+                    </td>
+                    <td>
+
+                                    &lt;ee:transform doc:name=&quot;Response Payload&quot; doc:id=&quot;1192a3c9-6f88-4a09-87ba-f5e3fdbebca1&quot; &gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        28
+                    </td>
+                    <td>
+
+                                      &lt;ee:message &gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        29
+                    </td>
+                    <td>
+
+                                        &lt;ee:set-payload resource=&quot;dwl/retrieve-course-enrol-response.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        30
+                    </td>
+                    <td>
+
+                                      &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        31
+                    </td>
+                    <td>
+
+                                    &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        32
+                    </td>
+                    <td>
+
+                                  &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        33
+                    </td>
+                    <td>
+
+                                &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        34
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;End Logger&quot; doc:id=&quot;b47d3f98-9639-4811-a140-bbe7f14b9d73&quot; message=&quot;End retrieve-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.retrieve-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        35
+                    </td>
+                    <td>
+
+                              &lt;/sub-flow&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        36
+                    </td>
+                    <td>
+
+                              &lt;sub-flow name=&quot;create-course-enrollment-sub-flow&quot; doc:id=&quot;6f871409-a62f-4a8f-a75c-426600b5ca61&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        37
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;Start Logger&quot; doc:id=&quot;7d66566a-bae8-4052-80a6-88efc1aa9cf0&quot; message=&quot;Start create-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        38
+                    </td>
+                    <td>
+
+                                &lt;ee:transform doc:name=&quot;Create Course  Enrollment Request Payload&quot; doc:id=&quot;d462406f-b36e-47da-90d0-306a10e8533f&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        39
+                    </td>
+                    <td>
+
+                                  &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        40
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-payload resource=&quot;dwl/create-course-enrollment-request.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        41
+                    </td>
+                    <td>
+
+                                  &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        42
+                    </td>
+                    <td>
+
+                                  &lt;ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        43
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable variableName=&quot;method&quot;&gt;&lt;![CDATA[&quot;POST&quot;]]&gt;&lt;/ee:set-variable&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        44
+                    </td>
+                    <td>
+
+                                    &lt;ee:set-variable resource=&quot;dwl/create-course-enrol-endpoint.dwl&quot; variableName=&quot;canvasPath&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        45
+                    </td>
+                    <td>
+
+                                  &lt;/ee:variables&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        46
+                    </td>
+                    <td>
+
+                                &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        47
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;Before Canvas call&quot; doc:id=&quot;de4602e8-a599-49d3-8eaa-71cc4fe4ee2f&quot; message=&quot;Before create-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        48
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;DEBUG&quot; doc:name=&quot;DEBUG: Before Canvas call&quot; doc:id=&quot;81091f6b-c300-4dbe-a1b2-fe0ec1bc865e&quot; message=&quot;#[payload]&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        49
+                    </td>
+                    <td>
+
+                                &lt;flow-ref doc:name=&quot;request-canvas-sub-flow&quot; doc:id=&quot;83b62f01-c431-4439-b383-c88030f2f5de&quot; name=&quot;request-canvas-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        50
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;After Canvas call&quot; doc:id=&quot;dfb63f09-129c-453b-9e54-07789573c415&quot; message=&quot;After create-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        51
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;DEBUG&quot; doc:name=&quot;DEBUG: After Canvas call&quot; doc:id=&quot;aef7dc55-1079-4005-befa-450e59d6c694&quot; message=&quot;#[payload]&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        52
+                    </td>
+                    <td>
+
+                                &lt;choice doc:name=&quot;isError&quot; doc:id=&quot;6ac3b304-c13b-4f53-9dd9-55505d4a1ba8&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        53
+                    </td>
+                    <td>
+
+                                  &lt;when expression=&quot;#[vars.isError == true]&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="uncovered">
+
+                    <td class="code-line">
+                        54
+                    </td>
+                    <td>
+
+                                    &lt;raise-error doc:name=&quot;CANVAS_SAPI:ENROLLMENT_NOT_CREATED&quot; doc:id=&quot;347fda16-b80a-4612-b217-33e6315bf860&quot; type=&quot;CANVAS_SAPI:ENROLLMENT_NOT_CREATED&quot; description=&quot;#[payload]&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        55
+                    </td>
+                    <td>
+
+                                  &lt;/when&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        56
+                    </td>
+                    <td>
+
+                                  &lt;otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        57
+                    </td>
+                    <td>
+
+                                    &lt;logger level=&quot;INFO&quot; doc:name=&quot;INFO Logger&quot; doc:id=&quot;d6390698-086c-40f4-b6d1-c778c3cd3e98&quot; message=&quot;Course enrolled successfully&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        58
+                    </td>
+                    <td>
+
+                                    &lt;ee:transform doc:name=&quot;Response Payload&quot; doc:id=&quot;c8ea7e01-9c6c-4ed1-a729-d7f8c844cd2f&quot;&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        59
+                    </td>
+                    <td>
+
+                                      &lt;ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        60
+                    </td>
+                    <td>
+
+                                        &lt;ee:set-payload resource=&quot;dwl/create-course-enrol-response.dwl&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        61
+                    </td>
+                    <td>
+
+                                      &lt;/ee:message&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        62
+                    </td>
+                    <td>
+
+                                    &lt;/ee:transform&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        63
+                    </td>
+                    <td>
+
+                                  &lt;/otherwise&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        64
+                    </td>
+                    <td>
+
+                                &lt;/choice&gt;
+                    </td>
+                </tr>
+                    <tr class="covered">
+
+                    <td class="code-line">
+                        65
+                    </td>
+                    <td>
+
+                                &lt;logger level=&quot;INFO&quot; doc:name=&quot;End Logger&quot; doc:id=&quot;04854e76-01a6-4396-973b-02b89ecc4da4&quot; message=&quot;End create-course-enrollment-sub-flow&quot; category=&quot;${logger.category}.create-course-enrollment-sub-flow&quot; /&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        66
+                    </td>
+                    <td>
+
+                              &lt;/sub-flow&gt;
+                    </td>
+                </tr>
+                    <tr class="no-flow-line">
+
+                    <td class="code-line">
+                        67
+                    </td>
+                    <td>
+
+                            &lt;/mule&gt;
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        </tbody>
+    </table>
+    <h4>(*) Number of processors executed during test</h4>
+</div>
+<script type="text/javascript" src="./assets/js/tsorter.min.js"></script>
+<script type="text/javascript">
+    function init() {
+        var sorter = tsorter.create('resources_table', 0, {
+            coverage: function (row) {
+                var cov = this.getCell(row).childNodes[1].childNodes[3].attributes['aria-valuenow'].textContent;
+                return parseFloat(cov.substring(cov[0].length - 1), 10);
+            }
+        });
+    }
+
+    window.onload = init;
+
+</script>
+</body>
+</html>
